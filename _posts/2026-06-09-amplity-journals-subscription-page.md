@@ -10,19 +10,11 @@ live: https://amplitysolutions.com/subscribe-to-our-journals
 excerpt: "At Amplity I was tasked to create a subscription form for all of our journals in time for a separation announcement from AONN+."
 ---
 
-<div class="uk-align-right@m" style="max-width:50%;" uk-lightbox>
-<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-desktop-full.webp">
-<img src="/img/projects/Amplity-Subscribe-To-Our-Journals-cropped.webp" alt="Amplity Journals Subscription Page Preview" style="width:100%;height:auto;">
-</a> 
- <p class="caption">Page on Desktop. Click to enlarge.</p>
-</div>
-
 <p>At Amplity I was tasked to create a subscription form for all of our journals in time for a separation announcement from AONN+. I designed the form, making sure it was consistent with the Amplity corporate website, and I coded it with HTML and CSS. The design scales to the width of the device or screen.</p>
 
 <p>At the time of writing this, the page is still up and can be visited <a href="https://amplitysolutions.com/subscribe-to-our-journals" target="_blank">here</a>.</p>
 
-
-<p style="padding-bottom:20px;">View more screenshots of this project below. Click to enlarge the images. Pinch to zoom in and out. Use left and right arrow keys to cycle through images.</p>
+<p style="padding-bottom:20px;">View screenshots of this project below. Click to enlarge the images. Pinch to zoom in and out. Use left and right arrow keys to cycle through images.</p>
 
 <div uk-lightbox class="gallery">
 
