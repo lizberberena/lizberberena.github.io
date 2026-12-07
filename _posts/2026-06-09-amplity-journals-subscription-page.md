@@ -3,7 +3,7 @@ layout: post
 title: "Amplity Journals Subscription Page"
 projectDate: "JUN&nbsp;2026"
 role: Web Development and Design
-img: Conquer-Homepage-Desktop.webp
+img: Amplity-Subscribe-To-Our-Journals.webp
 bgcolor: "#D1E4EC"
 link: https://lizberberena.com/projects/amplity-journals-subscription-page
 live: https://amplitysolutions.com/subscribe-to-our-journals
@@ -11,8 +11,8 @@ excerpt: "At Amplity I was tasked to create a subscription form for all of our j
 ---
 
 <div class="uk-align-right@m" style="max-width:50%;" uk-lightbox>
-<a href="/img/projects/2026-09-09-conquer-homepage-desktop.webp">
-<img src="/img/projects/Conquer-Homepage-Desktop-Preview.webp" alt="Amplity Journals Subscription Page Preview" style="width:100%;height:auto;">
+<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-desktop-full.webp">
+<img src="/img/projects/Amplity-Subscribe-To-Our-Journals-cropped.webp" alt="Amplity Journals Subscription Page Preview" style="width:100%;height:auto;">
 </a> 
  <p class="caption">Page on Desktop. Click to enlarge.</p>
 </div>
