@@ -28,18 +28,28 @@ excerpt: "At Amplity I was tasked to create a subscription form for all of our j
 
 <div uk-grid class="uk-child-width-1-3@m uk-grid-row-small uk-grid-column-small">
  <div>
- <a href="/img/projects/ACCCNN-Homepage-Mobile.webp">
-   <img src="/img/projects/ACCCNN-Homepage-Mobile-Preview.webp" alt="ACCCNN Homepage on Mobile">
+ <a href="/img/projects/Amplity-Subscribe-To-Our-Journals-desktop-full.webp">
+   <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-desktop-full.webp" alt="Subscription Page on Desktop">
 </a>
  </div>
 <div>
-<a href="/img/projects/ACCCNN-Mobile-Menu.webp">
- <img src="/img/projects/ACCCNN-Mobile-Menu.webp" alt="ACCCNN Menu on Mobile">
+<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-tablet-1-full.webp">
+ <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-tablet-1-preview.webp" alt="Subscription Page on Tablet 1">
 </a>   
 </div>
  <div>
-<a href="/img/projects/ACCCNN-Contact-Mobile.webp">
- <img src="/img/projects/ACCCNN-Contact-Mobile-Preview.webp" alt="ACCCNN Contact Page on Mobile">
+<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-tablet-2-full.webp">
+ <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-tablet-2-preview.webp" alt="Subscription Page on Tablet 2">
+</a>   
+</div>
+  <div>
+<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-mobile-landscape-full.webp">
+ <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-mobile-landscape-preview.webp" alt="Subscription Page on Mobile Landscape">
+</a>   
+</div>
+ <div>
+<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-mobile-full.webp">
+ <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-mobile-preview.webp" alt="Subscription Page on Mobile">
 </a>   
 </div>
 </div>
