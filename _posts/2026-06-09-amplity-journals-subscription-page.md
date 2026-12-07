@@ -12,7 +12,7 @@ excerpt: "At Amplity I was tasked to create a subscription form for all of our j
 
 <p>At Amplity I was tasked to create a subscription form for all of our journals in time for a separation announcement from AONN+. I designed the form, making sure it was consistent with the Amplity corporate website, and I coded it with HTML and CSS. The design scales to the width of the device or screen.</p>
 
-<p>At the time of writing this, the page is still up and can be visited <a href="https://amplitysolutions.com/subscribe-to-our-journals" target="_blank">here</a>.</p>
+<p>At the time of writing this, the page is still up and can be <a href="https://amplitysolutions.com/subscribe-to-our-journals" target="_blank">visited here&nbsp;<i class="fas fa-arrow-up external"></i></a>.</p>
 
 <p style="padding-bottom:20px;">View screenshots of this project below. Click to enlarge the images. Pinch to zoom in and out. Use left and right arrow keys to cycle through images.</p>
 
