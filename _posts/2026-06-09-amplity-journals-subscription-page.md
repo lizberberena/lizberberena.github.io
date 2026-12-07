@@ -18,7 +18,7 @@ excerpt: "At Amplity I was tasked to create a subscription form for all of our j
 
 <div uk-lightbox class="gallery">
 
-<div uk-grid class="uk-child-width-1-3@m uk-grid-row-small uk-grid-column-small">
+<div uk-grid="masonry: pack" class="uk-child-width-1-3@m uk-grid-row-small uk-grid-column-small">
  <div>
  <a href="/img/projects/Amplity-Subscribe-To-Our-Journals-desktop-full.webp">
    <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-desktop-full.webp" alt="Subscription Page on Desktop">
