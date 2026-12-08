@@ -4,7 +4,7 @@ title: "Amplity Journals Subscription Page"
 projectDate: "JUN&nbsp;2026"
 role: Web Development and Design
 img: Amplity-Subscribe-To-Our-Journals-phone.webp
-bgcolor: "#E3FFEF"
+bgcolor: "#CAB1FF"
 link: https://lizberberena.com/projects/amplity-journals-subscription-page
 live: https://amplitysolutions.com/subscribe-to-our-journals
 excerpt: "At Amplity I was tasked with creating a subscription form for all of our journals in time for a separation announcement from AONN+."
