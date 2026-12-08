@@ -4,10 +4,11 @@ title: "MAGIC Foundation Video Library"
 projectDate: "NOV&nbsp;2023"
 role: Web Development
 img: MAGIC-Foundation-Video-Library.webp
-bgcolor: "#CAB1FF"
+bgcolor: "#78AAFE"
 link: https://lizberberena.com/projects/magic-foundation-video-library
 demo: https://drive.google.com/file/d/1cr32K2qtztWQmOROMbk2yqqVdNAfx-ex/view?usp=sharing
 excerpt: "At Amplity I was tasked with designing and creating the video library page of The MAGIC Foundation."
+featured: "yes"
 ---
 
 <p>At Amplity I was tasked with creating the video library page of The MAGIC Foundation. They wanted a static page using Youtube links that they could easily copy and paste onto their website, so I wrote the page in HTML and CSS and used thumbnails from the videos. I made it a simple responsive grid matching the theme of the website and used developer tools to check how it would display once inserted. After I finished creating it, they changed their mind and asked for it to be changed to a list instead of a grid. I saved both versions, because I preferred the first design. They did not give me access to their website to add the code myself, and for some reason unknown to me, they never went forward with using my work despite having a back-and-forth design review for months.</p>
