@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Amplity Journals Subscription Page"
+title: "Amplity Journals Subscriber Retention Project"
 projectDate: "JUN&nbsp;2026"
 role: Web Development and Design
 img: Amplity-Subscribe-To-Our-Journals-phone.webp
