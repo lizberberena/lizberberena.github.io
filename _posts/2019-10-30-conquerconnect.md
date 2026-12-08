@@ -22,7 +22,7 @@ featured: "yes"
 
 <p><a href="https://drive.google.com/file/d/1sg1apKLeVsCYFK938cfJ2-qBkad4sz7s/view?usp=sharing" target="_blank" rel="nofollow">Download the ZIP&nbsp;<i class="fas fa-download"></i></a> of this microsite.</p>
 
-<p style="padding-bottom:20px;">View more screenshots of this project below. Click to enlarge the images. Pinch to zoom in and out. Use left and right arrow keys to cycle through images.</p>
+<p style="padding-bottom:20px;">View more images of this project below. Click to enlarge the images. Pinch to zoom in and out. Use left and right arrow keys to cycle through images.</p>
 
 
 <div uk-lightbox class="gallery">
