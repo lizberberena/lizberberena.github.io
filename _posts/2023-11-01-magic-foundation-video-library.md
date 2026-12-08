@@ -33,7 +33,7 @@ excerpt: "At Amplity I was tasked with designing and creating the video library 
  </div>
 <div>
 <a href="/img/projects/MAGIC-Foundation-List-Video-Library-Mock-Desktop.webp">
- <img src="/img/projects/MAGIC-Foundation-List-Video-Library-Mock-Desktop.webp" alt="Magic Foundation Video Library List on Desktop">
+ <img src="/img/projects/MAGIC-Foundation-List-Video-Library-Mock-Desktop-Preview.webp" alt="Magic Foundation Video Library List on Desktop">
 </a>   
 </div>
 
