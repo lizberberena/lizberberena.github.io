@@ -6,7 +6,7 @@ role: Web Development
 img: Amplity-Subscribe-To-Our-Journals-phone.webp
 bgcolor: "#CAB1FF"
 link: https://lizberberena.com/projects/magic-foundation-video-library
-demo: 
+demo: https://drive.google.com/file/d/1cr32K2qtztWQmOROMbk2yqqVdNAfx-ex/view?usp=sharing
 excerpt: "At Amplity I was tasked with designing and creating the video library page of the Magic Foundation."
 ---
 
