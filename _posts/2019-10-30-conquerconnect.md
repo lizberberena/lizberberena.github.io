@@ -20,7 +20,7 @@ featured: "yes"
 
 <p style="">At The Lynx Group, I put together a microsite to promote the brand <em>CONQUER</em> at a conference. It was put on a custom USB drive that could be accessed offline by attendees on-site on their laptops. This was a group effort. My role was to create the web page with HTML and CSS that matched the theme of the online website, and its function was to present the promotional videos and graphics created by the team members.</p>
 
-<p><a href="https://drive.google.com/file/d/1sg1apKLeVsCYFK938cfJ2-qBkad4sz7s/view?usp=sharing" target="_blank" rel="nofollow">Download the ZIP&nbsp;<i class="fas fa-download"></i></a> of this microsite.</p>
+<p><a href="https://drive.google.com/file/d/1sg1apKLeVsCYFK938cfJ2-qBkad4sz7s/view?usp=sharing" target="_blank" rel="nofollow">Download the ZIP&nbsp;<i class="fas fa-download"></i></a> of this microsite. The branding on this project is outdated.</p>
 
 <p style="padding-bottom:20px;">View more images of this project below. Click to enlarge the images. Pinch to zoom in and out. Use left and right arrow keys to cycle through images.</p>
 
