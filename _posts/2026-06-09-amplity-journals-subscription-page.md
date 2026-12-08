@@ -3,7 +3,7 @@ layout: post
 title: "Amplity Journals Subscription Page"
 projectDate: "JUN&nbsp;2026"
 role: Web Development and Design
-img: Amplity-Subscribe-To-Our-Journals.webp
+img: Amplity-Subscribe-To-Our-Journals-phone.webp
 bgcolor: "#E3FFEF"
 link: https://lizberberena.com/projects/amplity-journals-subscription-page
 live: https://amplitysolutions.com/subscribe-to-our-journals
