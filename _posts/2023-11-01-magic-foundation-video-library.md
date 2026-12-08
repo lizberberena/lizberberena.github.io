@@ -14,7 +14,7 @@ excerpt: "At Amplity I was tasked with designing and creating the video library 
 <a href="/img/projects/MAGIC-Foundation-Grid-Video-Library-Mock-Desktop.webp">
 <img src="/img/projects/MAGIC-Foundation-Grid-Video-Library-Mock-Desktop-Preview.webp" alt="MAGIC Foundation Video Library Grid on Desktop" style="width:100%;height:auto;">
 </a>
- <p class="caption">MAGIC Foundation Video Library Grid on Desktop. Click to enlarge.</p>
+ <p class="caption">MAGIC Foundation Video Library Grid Design on Desktop. Click to enlarge.</p>
 </div>
 
 <p>At Amplity I was tasked with creating the video library page of The MAGIC Foundation. They wanted a static page using Youtube links that they could easily copy and paste onto their website, so I wrote the page in HTML and CSS and used thumbnails from the videos. I made it a simple responsive grid matching the theme of the website and used developer tools to check how it would display once inserted. After I finished creating it, they changed their mind and asked for it to be changed to a list instead of a grid. I saved both versions, because I preferred the first design. They did not give me access to their website to add the code myself, and for some reason unknown to me, they never went forward with using my work despite having a back-and-forth design review for months.</p>
@@ -30,11 +30,13 @@ excerpt: "At Amplity I was tasked with designing and creating the video library 
  <a href="/img/projects/MAGIC-Foundation-Grid-Video-Library-Mock-Mobile.webp">
    <img src="/img/projects/MAGIC-Foundation-Grid-Video-Library-Mock-Mobile-Preview.webp" alt="MAGIC Foundation Video Library Grid on Mobile">
 </a>
+  <p class="caption">Magic Foundation Video Library Grid Design on Mobile.</p>
  </div>
 <div>
 <a href="/img/projects/MAGIC-Foundation-List-Video-Library-Mock-Desktop.webp">
  <img src="/img/projects/MAGIC-Foundation-List-Video-Library-Mock-Desktop-Preview.webp" alt="MAGIC Foundation Video Library List on Desktop">
 </a>   
+  <p class="caption">Magic Foundation Video Library List Design.</p>
 </div>
 
 </div>
