@@ -7,7 +7,7 @@ img: MAGIC-Foundation-Video-Library.webp
 bgcolor: "#788DAF"
 link: https://lizberberena.com/projects/magic-foundation-video-library
 demo: https://drive.google.com/file/d/1cr32K2qtztWQmOROMbk2yqqVdNAfx-ex/view?usp=sharing
-excerpt: "At Amplity I was tasked with designing and creating the video library page of The MAGIC Foundation."
+excerpt: "At Amplity I was tasked with creating the video library page of The MAGIC Foundation based on their feedback."
 featured: "yes"
 ---
 
