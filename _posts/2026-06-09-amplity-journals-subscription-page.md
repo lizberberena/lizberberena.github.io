@@ -7,11 +7,11 @@ img: Amplity-Subscribe-To-Our-Journals.webp
 bgcolor: "#E3FFEF"
 link: https://lizberberena.com/projects/amplity-journals-subscription-page
 live: https://amplitysolutions.com/subscribe-to-our-journals
-excerpt: "At Amplity I was tasked to create a subscription form for all of our journals in time for a separation announcement from AONN+."
+excerpt: "At Amplity I was tasked with creating a subscription form for all of our journals in time for a separation announcement from AONN+."
 featured: "yes"
 ---
 
-<p>At Amplity I was tasked to create a subscription form for all of our journals in time for a separation announcement from AONN+. I designed the form, making sure it was consistent with the Amplity corporate website, and I coded it with HTML and CSS. The design scales to the width of the device or screen. The address fields only appear when a user selects a print list, and they hide again if the user deselects all print lists.</p>
+<p>At Amplity I was tasked with creating a subscription form for all of our journals in time for a separation announcement from AONN+. I designed the form, making sure it was consistent with the Amplity corporate website, and I coded it with HTML and CSS. The design scales to the width of the device or screen. The address fields only appear when a user selects a print list, and they hide again if the user deselects all print lists.</p>
 
 <p>At the time of writing this, the page is still up and can be <a href="https://amplitysolutions.com/subscribe-to-our-journals" target="_blank">visited here&nbsp;<i class="fas fa-arrow-up external"></i></a>.</p>
 
