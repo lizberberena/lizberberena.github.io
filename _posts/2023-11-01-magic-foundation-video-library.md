@@ -12,9 +12,9 @@ excerpt: "At Amplity I was tasked with designing and creating the video library 
 
 <div class="uk-align-right@m gallery" style="max-width:50%;" uk-lightbox>
 <a href="/img/projects/MAGIC-Foundation-Grid-Video-Library-Mock-Desktop.webp">
-<img src="/img/projects/MAGIC-Foundation-Grid-Video-Library-Mock-Desktop-Preview.webp" alt="Magic Foundation Video Library on Desktop" style="width:100%;height:auto;">
+<img src="/img/projects/MAGIC-Foundation-Grid-Video-Library-Mock-Desktop-Preview.webp" alt="Magic Foundation Video Library Grid on Desktop" style="width:100%;height:auto;">
 </a>
- <p class="caption">Magic Foundation Video Library on Desktop. Click to enlarge.</p>
+ <p class="caption">Magic Foundation Video Library Grid on Desktop. Click to enlarge.</p>
 </div>
 
 <p>At Amplity I was tasked with creating the video library page of the Magic Foundation. They wanted a static page using Youtube links that they could easily copy and paste onto their website, so I wrote the page in HTML and CSS and used thumbnails from the videos. I made it a simple responsive grid matching the theme of the website and used developer tools to check how it would display once inserted. After I finished creating it, they changed their mind and asked for it to be changed to a list instead of a grid. I saved both versions, because I preferred the first design. They did not give me access to their website to add the code myself, and for some reason unknown to me, they never went forward with using my work despite having a back-and-forth design review for months.</p>
@@ -25,32 +25,18 @@ excerpt: "At Amplity I was tasked with designing and creating the video library 
 
 <div uk-lightbox class="gallery">
 
-<div uk-grid="masonry: pack" class="uk-child-width-1-3@m uk-grid-row-small uk-grid-column-small">
+<div uk-grid="masonry: pack" class="uk-child-width-1-2@m uk-grid-row-small uk-grid-column-small">
  <div>
- <a href="/img/projects/Amplity-Subscribe-To-Our-Journals-desktop-full.webp">
-   <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-desktop-full.webp" alt="Subscription Page on Desktop">
+ <a href="/img/projects/MAGIC-Foundation-Grid-Video-Library-Mock-Mobile.webp">
+   <img src="/img/projects/MAGIC-Foundation-Grid-Video-Library-Mock-Mobile-Preview.webp" alt="Magic Foundation Video Library Grid on Mobile">
 </a>
  </div>
 <div>
-<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-tablet-1-full.webp">
- <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-tablet-1-preview.webp" alt="Subscription Page on Tablet 1">
+<a href="/img/projects/MAGIC-Foundation-List-Video-Library-Mock-Desktop.webp">
+ <img src="/img/projects/MAGIC-Foundation-List-Video-Library-Mock-Desktop-Preview.webp" alt="Magic Foundation Video Library List on Desktop">
 </a>   
 </div>
- <div>
-<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-tablet-2-full.webp">
- <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-tablet-2-preview.webp" alt="Subscription Page on Tablet 2">
-</a>   
-</div>
-  <div>
-<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-mobile-landscape-full.webp">
- <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-mobile-landscape-preview.webp" alt="Subscription Page on Mobile Landscape">
-</a>   
-</div>
- <div>
-<a href="/img/projects/Amplity-Subscribe-To-Our-Journals-mobile-full.webp">
- <img src="/img/projects/Amplity-Subscribe-To-Our-Journals-mobile-preview.webp" alt="Subscription Page on Mobile">
-</a>   
-</div>
+
 </div>
  </div>
 
